@@ -1,0 +1,26 @@
+{
+  "name": "chap1lab-task1",
+  "version": "1.0.0",
+  "description": "In this task, you will get a demonstration of a static website in which a web server delivers static web content without server-side programming. You will also explore different dev tools of the browser.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/houcine1amraoui/chap1lab-task1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/houcine1amraoui/chap1lab-task1/issues"
+  },
+  "homepage": "https://github.com/houcine1amraoui/chap1lab-task1#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  }
+}
